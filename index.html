@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Magnum Editions | Aloka Memorial Trust</title>
+    <meta
+      name="description"
+      content="Magnum Editions presents the Aloka Memorial Trust conservation mission and the Wonderful World Series."
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="intro-loader" data-intro aria-hidden="true">
+      <img src="assets/logo.svg" alt="">
+    </div>
+
+    <header class="site-header" data-header>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#wonderful-world">Wonderful World</a>
+        <a href="#reflections">Reflection</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <a class="brand" href="#top" aria-label="Magnum Editions home">
+        <img src="assets/logo.svg" alt="Magnum Editions">
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-button>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+    </header>
+
+    <aside class="site-menu" id="site-menu" aria-hidden="true" data-menu>
+      <div class="menu-inner">
+        <p class="eyebrow">Explore</p>
+        <a href="#trust">Aloka Memorial Trust</a>
+        <a href="#wonderful-world">Wonderful World Series</a>
+        <a href="#australia">Australia</a>
+        <a href="#reflections">Reflections / Field Notes</a>
+        <a href="#correspondence">Correspondence</a>
+      </div>
+    </aside>
+
+    <main id="top">
+      <section class="hero" aria-label="Cinematic hero video">
+        <div class="hero-media" aria-hidden="true">
+          <video class="hero-video" autoplay muted loop playsinline preload="metadata" data-hero-video>
+            <source src="assets/hero.mp4" type="video/mp4">
+          </video>
+          <div class="hero-placeholder has-image">
+            <img src="assets/hero-poster.jpg" alt="Cinematic coastal cliffs for the Magnum Editions hero">
+            <span>Hero video: assets/hero.mp4</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="opening-statement featured-opening" id="featured">
+        <div class="media-slot featured-opening-image has-image" data-label="Featured essay image">
+          <img src="assets/i.avif" alt="Institutional cultural dialogue for the featured essay">
+        </div>
+        <div class="featured-opening-copy">
+          <p class="eyebrow">Featured Essay</p>
+          <h1>Morocco and the Memory of Landscapes</h1>
+          <p>
+            A reflective cultural work on landscape, diplomacy, silence, and the moral imagination
+            of a nation. The essay introduces the intellectual layer of the project without turning
+            it into news, travel, or promotion.
+          </p>
+          <a class="text-link" href="#reflections">Read Essay</a>
+        </div>
+      </section>
+
+      <section class="scroll-feature" aria-label="Magnum Editions feature feed">
+        <div class="scroll-feature-visual">
+          <div class="media-slot feature-anchor has-image" data-label="Australia landscape">
+            <img src="assets/australia-mountains-pano.jpg" alt="Wide Australian mountain landscape">
+          </div>
+          <div class="anchor-copy">
+            <p class="eyebrow">Foundation Asset</p>
+            <h2>Magnum Editions</h2>
+            <p>Conservation, books, memory, and cultural dialogue.</p>
+          </div>
+        </div>
+
+        <div class="scroll-feature-feed">
+          <article>
+            <div class="media-slot feed-image has-image" data-label="Trust conservation photograph">
+              <img src="assets/aloka-memory.jpg" alt="Black and white portrait connected to memory and trust">
+            </div>
+            <p class="eyebrow">Conservation</p>
+            <h3>Aloka Memorial Trust</h3>
+            <p>
+              The trust's conservation work gives the website its moral centre and establishes
+              credibility before outreach begins.
+            </p>
+          </article>
+
+          <article>
+            <div class="media-slot feed-image has-image" data-label="Wonderful World book photograph">
+              <img src="assets/book-standing.png" alt="Wonderful World Australia book standing upright">
+            </div>
+            <p class="eyebrow">Publication</p>
+            <h3>Wonderful World Series</h3>
+            <p>
+              Coffee-table books created to inspire nature consciousness through photography,
+              poetry, and country-specific reflection.
+            </p>
+          </article>
+
+          <article>
+            <div class="media-slot feed-image has-image" data-label="Australia landscape image">
+              <img src="assets/spread-blue-mountains.png" alt="Australia book spread with blue mountain landscape">
+            </div>
+            <p class="eyebrow">Australia</p>
+            <h3>Selected Spreads</h3>
+            <p>
+              Interior pages should appear with calm motion, using a slow pan and zoom rather than
+              fast edits.
+            </p>
+          </article>
+
+          <article>
+            <div class="media-slot feed-image has-image" data-label="Ambassador / institution image">
+              <img src="assets/i.avif" alt="Institutional conversation with a cultural representative">
+            </div>
+            <p class="eyebrow">Dialogue</p>
+            <h3>Ambassadors and Institutions</h3>
+            <p>
+              Cultural dialogue appears quietly where relevant, supporting the trust and the books
+              without becoming promotional.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="book-showcase-intro" aria-label="Book showcase introduction">
+        <p class="eyebrow">Wonderful World Series</p>
+        <h2>Book Showcase</h2>
+        <p>
+          A visual entry into the Australia volume: object, cover, pages, landscape, and the slow
+          cinematic movement of the book film.
+        </p>
+      </section>
+
+      <section class="frame-film" aria-label="Wonderful World scroll film" data-frame-film>
+        <div class="frame-film-sticky">
+          <canvas class="frame-film-canvas" width="1920" height="1080" data-frame-canvas></canvas>
+          
+        </div>
+      </section>
+
+      <section class="essay-feature about-feature" id="about">
+        <div class="media-slot article-image has-image" data-label="About image">
+          <img src="assets/i3.jpg" alt="Alok Sardana seated on a vehicle in an Australian coastal landscape">
+        </div>
+        <article>
+          <p class="eyebrow">About</p>
+          <h2>A quiet cultural platform for long-horizon work.</h2>
+          <p>
+            Aloka remains the emotional and moral origin of the work. The Aloka Memorial Trust
+            gives ethical direction through conservation, while the Wonderful World Series becomes
+            the cultural body of books, essays, memory, and international dialogue.
+          </p>
+          <a class="text-link" href="#correspondence">Correspondence</a>
+        </article>
+      </section>
+
+      
+
+      
+    </main>
+
+    <footer class="site-footer" id="correspondence">
+      <div class="footer-main">
+        <img class="footer-logo" src="assets/logo.svg" alt="Magnum Editions">
+        <p class="eyebrow">Correspondence</p>
+        <h2>For ambassadors, institutions, and cultural partners.</h2>
+      </div>
+
+      <div class="footer-side">
+        <div class="contact-details">
+          <p class="footer-label">Contact</p>
+          <a href="mailto:correspondence@aloka.world">correspondence@aloka.world</a>
+          <span>Institutional correspondence and cultural dialogue</span>
+        </div>
+
+        <nav class="social-links" aria-label="Social media">
+          <a href="https://www.linkedin.com/m/profile/in/colaloksardanavsm" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 8h3.3v11H5V8Zm1.7-5C7.8 3 8.6 3.8 8.6 4.8S7.8 6.6 6.7 6.6 4.8 5.8 4.8 4.8 5.6 3 6.7 3Zm4 5H14v1.5h.1c.4-.8 1.5-1.8 3.1-1.8 3.3 0 3.9 2.2 3.9 5V19h-3.3v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V19h-3.3V8Z"/>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/PhotographyAlokSardana/?ref=aymt_homepage_panel" target="_blank" rel="noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14 8.1V6.6c0-.7.5-.9.9-.9H17V2.3L14.1 2c-3.2 0-4.3 1.9-4.3 4.2v1.9H7v3.7h2.8V22H14V11.8h2.8l.5-3.7H14Z"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/aesthetic.sector/" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7.4 2h9.2A5.4 5.4 0 0 1 22 7.4v9.2a5.4 5.4 0 0 1-5.4 5.4H7.4A5.4 5.4 0 0 1 2 16.6V7.4A5.4 5.4 0 0 1 7.4 2Zm0 3.2a2.2 2.2 0 0 0-2.2 2.2v9.2a2.2 2.2 0 0 0 2.2 2.2h9.2a2.2 2.2 0 0 0 2.2-2.2V7.4a2.2 2.2 0 0 0-2.2-2.2H7.4Zm4.6 2.7a4.1 4.1 0 1 1 0 8.2 4.1 4.1 0 0 1 0-8.2Zm0 2.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Zm4.5-3.4a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"/>
+            </svg>
+          </a>
+        </nav>
+
+        <form class="notes-form" aria-label="Receive occasional notes">
+          <label for="email">Receive Occasional Notes</label>
+          <div>
+            <input id="email" type="email" placeholder="Email address">
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="site-credits" aria-label="Site credits">
+        <div class="credit-pill">
+          <img src="assets/fabulous-logo.png" alt="Fabulous">
+          <span></span>
+          <img class="go-logo" src="assets/gocommercially-logo.png" alt="GoCommercially">
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
